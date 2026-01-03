@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WELCOME TO PHILLIMON EKHA</title>
+<meta name="description" content="Phillimon Ekha Hacker Tech Hub – WhatsApp Unban, Phone Reset, AI Tools, Movies, Football, Library, Hardware Fixes. English + Chichewa.">
+<style>
+body{margin:0;padding:0;font-family:Arial,sans-serif;background:#020617;color:#22c55e}
+h1,h2{text-align:center}
+input,button{padding:10px;margin-top:8px;width:100%;background:#000;color:#22c55e;border:1px solid #22c55e;border-radius:8px}
+button{cursor:pointer;font-weight:bold}
+.box{border:1px solid #22c55e;padding:15px;margin:15px 0;border-radius:12px}
+iframe{width:100%;height:260px;border:none;margin-top:10px}
+a{color:#22c55e;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:15px;margin-top:10px}
+.btn{border:1px solid #22c55e;color:#22c55e;padding:12px;border-radius:12px;text-align:center;text-decoration:none;transition:0.3s;font-weight:bold}
+.btn:hover{background:#22c55e;color:#020617}
+.ad-box{border:1px dashed #22c55e;padding:12px;border-radius:12px;text-align:center;margin:20px 0}
+</style>
+</head>
+<body>
+
+<h1>WELCOME TO PHILLIMON EKHA</h1>
+<p style="text-align:center;color:#a7f3d0">Hacker Style Tech Hub | English + Chichewa</p>
+
+<!-- SEARCH -->
+<div class="box">
+<h2>Smart Search</h2>
+<input id="searchInput" placeholder="Search WhatsApp, Samsung reset, movies, library...">
+<button onclick="doSearch()">Search</button>
+<div id="searchOut"></div>
+</div>
+
+<!-- AI CHAT -->
+<div class="box">
+<h2>AI Assistant</h2>
+<input id="aiInput" placeholder="Ask: WhatsApp unban, Samsung reset, library...">
+<button onclick="aiReply()">Ask AI</button>
+<div id="aiOut"></div>
+</div>
+
+<!-- CONNECT -->
+<div class="box">
+<h2>Connect & App</h2>
+<div class="grid">
+<a class="btn" href="https://wa.me/265986445528" target="_blank">💬 WhatsApp Chat</a>
+<a class="btn" href="https://wa.me/265986445528?call" target="_blank">🟢 WhatsApp Call</a>
+<a class="btn" href="tel:+265986445528">📞 Direct Call</a>
+<a class="btn" href="https://www.facebook.com/phillimon.isaac.2025" target="_blank">📘 Facebook</a>
+<a class="btn" href="https://hunteroxe1-ai.github.io/PhillApp/" target="_blank">📱 My App</a>
+</div>
+</div>
+
+<!-- SERVICES -->
+<div class="box">
+<h2>Services & Guides</h2>
+<div class="grid">
+<div class="btn" onclick="alert('WhatsApp Unban Guide: Search WhatsApp support → enter number & email → explain ban → submit & wait')">WhatsApp Unban</div>
+<div class="btn" onclick="alert('Phone Reset: Samsung, Tecno, Itel, Infinix, Oppo, Xiaomi → Follow hardware keys steps')">Phone Reset</div>
+<div class="btn" onclick="alert('Tech Consultation: Private support for phones, apps & issues')">Consultation</div>
+</div>
+</div>
+
+<!-- LIBRARY -->
+<div class="box">
+<h2>Library</h2>
+<a class="btn" href="https://openlibrary.org" target="_blank">📚 Read Online / Download Books</a>
+</div>
+
+<!-- MOVIES -->
+<div class="box">
+<h2>Movies</h2>
+<iframe src="https://www.youtube.com/embed?listType=search&list=free+movies"></iframe>
+</div>
+
+<!-- FOOTBALL -->
+<div class="box">
+<h2>Live Football</h2>
+<iframe src="https://www.scorebat.com/embed/"></iframe>
+</div>
+
+<!-- AD / Monetization -->
+<div class="ad-box">
+📢 Monetization / Affiliate / Ads Ready
+</div>
+
+<footer style="text-align:center;padding:15px;border-top:1px solid #22c55e;margin-top:20px;color:#a7f3d0">
+© 2026 Phillimon Ekha | Hacker Style Tech Hub | All-in-One Platform
+</footer>
+
+<script>
+// SMART SEARCH LOGIC
+const searchData = {
+"whatsapp unban":"WhatsApp Unban Guide: dinani 👉support@whatsapp.com. → enter number & email → Hello WhatsApp Support Team,
+
+My name is [Dzina lanu]. My phone number linked to WhatsApp is [+265xxxxxxxxx].  
+
+I recently noticed that my account has been banned. I am unsure why this has happened, but I assure you that I have always followed WhatsApp's Terms of Service.  
+
+Could you please review my account and help me restore access? I would greatly appreciate any guidance or assistance you can provide.  
+
+Thank you for your time and support.  
+
+Best regards,  
+[Dzina lanu]→ submit & wait",
+"samsung reset":"Samsung Reset: Power off → Volume Up + Power → Factory Reset → Reboot",
+"itel reset":"Itel Reset: Power off → Volume Up + Power → Wipe Data → Reboot",
+"tecno reset":"Tecno Reset: Power off → Volume Up + Power → Factory Reset → Reboot",
+"library":"Check https://openlibrary.org for free books & tech guides",
+"movies":"Watch movies online via YouTube free movie list",
+"football":"Live football via ScoreBat embed"
+};
+
+function doSearch(){
+let q=document.getElementById("searchInput").value.toLowerCase();
+let o=document.getElementById("searchOut"); o.innerHTML="";
+if(searchData[q]){ o.innerHTML="<p><b>Zomwe mukufuna ndi izi:</b> "+searchData[q]+"</p>"; }
+else{ o.innerHTML=`<a target="_blank" href="https://www.google.com/search?q=${encodeURIComponent(q)}">Search on Google</a>`; }
+}
+
+// AI LOGIC
+function aiReply(){
+let q=document.getElementById("aiInput").value.toLowerCase();
+let o=document.getElementById("aiOut");
+let a="AI: Try another question.";
+if(q.includes("whatsapp")) a="AI: WhatsApp unban guide → Search WhatsApp Support & submit form";
+if(q.includes("reset")) a="AI: Reset phone using hardware keys steps";
+if(q.includes("library")) a="AI: Free books available at OpenLibrary.org";
+if(q.includes("movies")) a="AI: Watch free movies via embedded YouTube iframe";
+if(q.includes("football")) a="AI: Live football scores via ScoreBat iframe";
+o.innerHTML="<b>"+a+"</b>";
+}
+</script>
+
+</body>
+</html>
